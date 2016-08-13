@@ -1,5 +1,8 @@
 This serves as a reminder page for myself where I left off in researching how to do async reads from windows console
 
+TODO: import and create signature for
+[ReadConsoleInput](https://msdn.microsoft.com/en-us/library/ms685035(v=vs.85).aspx)
+
     import asyncdispatch, asyncfile, winlean
 
     var secAttr = new SECURITY_ATTRIBUTES
