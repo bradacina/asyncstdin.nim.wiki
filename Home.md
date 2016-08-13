@@ -1,3 +1,5 @@
+This serves as a reminder page for myself where I left off in researching how to do async reads from windows console
+
     import asyncdispatch, asyncfile, winlean
 
     var secAttr = new SECURITY_ATTRIBUTES
@@ -25,6 +27,7 @@
       if n == 0x102:
         continue
       elif n == 0x0:
+        # TODO: this does not work. use ReadConsoleInput instead
         #read the bytes
         echo "reading"
         var s = readBytes(stdin, input, 0.Natural, 1.Natural)
